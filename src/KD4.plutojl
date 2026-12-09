@@ -79,7 +79,7 @@ begin
 	    C2 = [C2dict[option] for option in tablecat],
 	    C3 = [C3dict[option] for option in tablecat],
 	)
-	pretty_table(HTML, df, show_subheader = false)
+	pretty_table(HTML, df, show_first_column_label_only = true)
 end
 
 # ╔═╡ 00071238-7b0f-457b-a118-ff0bb4f026f7
@@ -89,9 +89,7 @@ md"### Table KD-430"
 begin
 	path = normpath(@__FILE__, "..", "..", "data", "Table KD-430.csv")
 	df_cg = DataFrame(CSV.File(path))
-	pretty_table(HTML, df_cg, show_subheader = false)
-
-	#println(df_cg[df_cg.Material .== "High strength low alloy steels", :C_0])
+	pretty_table(HTML, df_cg, show_first_column_label_only = true)
 end
 
 # ╔═╡ c7014b32-e4c4-40ff-82a8-1d64869d740a

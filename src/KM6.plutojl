@@ -402,7 +402,7 @@ function beautify(df::DataFrame)
 	pt = pretty_table(
 		HTML,
 		bdf,
-		header = header,
+		column_labels = header,
 		alignment = [:l, :r, :r, :c, :c, :c, :c],
 	)
     return render_math(pt)
